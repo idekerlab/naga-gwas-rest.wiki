@@ -36,9 +36,11 @@ After a few minutes the previous command should have exited and the machine will
 vagrant ssh
 ```
 
+The above command should have connected the terminal to the virtual machine.
+
 ### 4) Start REST service
 
-From the terminal run the following command:
+Now that we are on the virtual machine from the previous invocation of `vagrant ssh`, run the following command to start the REST service in development mode:
 
 ```Bash
 export FLASK_APP=nbgwas_rest
@@ -47,9 +49,9 @@ export FLASK_APP=nbgwas_rest
 
 Once launched open a browser on your computer to http://localhost:5000/nbgwas and if successful a page with REST documentation should be visible.
 
-### 7)
+### 7) Start nbgwas_taskrunner.py
 
-There are two parts to the nbgwas_rest service, the REST web interface and a task runner `nbgwas_taskrunner.py` In this step we will start the `nbgwas_taskrunner.py`
+There are two parts to the nbgwas_rest service, the REST web interface and a task runner `nbgwas_taskrunner.py` In this step we will start the `nbgwas_taskrunner.py` on the virtual machine
 
 Open another terminal on your machine and change to the nbgwas_rest directory (same one as in step 1). Once there run these commands:
 
@@ -58,7 +60,9 @@ vagrant ssh
 nbgwas_taskrunner.py -vvvv --wait_time 1 /tmp
 ```
 
-Now leave this window aside and try running a job via the REST service.
+The `nbgwas_taskrunner.py` will run indefinitely looking for tasks to process.
+
+Now leave this window aside and try running a job via the REST service. When done running jobs hit `Ctrl-c` and then type `exit` to get off of the virtual machine.
 
 
 ### 6) Shutdown and destroy the virtual machine
