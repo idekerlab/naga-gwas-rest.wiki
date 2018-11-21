@@ -5,4 +5,6 @@ nbgwas_rest is a REST service front-end for [Network Boosted Genome Wide Associa
 More information about NBGWAS can be found [here][nbgwas]
 
 
+#### Developer topics
+
 [NBGWAS-REST running under a Vagrant Virtual Machine](NBGWAS-REST-under-Vagrant-Virtual-Machine)
