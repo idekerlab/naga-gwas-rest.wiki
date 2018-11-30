@@ -17,16 +17,12 @@ Before deploy verify code is working by invoking:
 ```Bash
 make coverage
 ```
-The above command runs the unit tests and calculates code coverage of the unit tests.  
-
-**NOTE:** If using [Anaconda][anaconda] on a Mac the above command may fail, in which case run `make coveragemac`
+The above command runs the unit tests and calculates code coverage of the unit tests. **NOTE:** If using [Anaconda][anaconda] on a Mac the above command may fail, in which case run `make coveragemac`
 
 ```Bash
  make test
 ````
-All tests should pass
-
-**NOTE:** If using [Anaconda][anaconda] on a Mac the above command may fail, in which case run `make testmac`
+All tests should pass. **NOTE:** If using [Anaconda][anaconda] on a Mac the above command may fail, in which case run `make testmac`
 
 ```Bash
 make lint
