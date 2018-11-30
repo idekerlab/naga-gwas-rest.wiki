@@ -2,6 +2,7 @@
 [pypi]: https://pypi.python.org/pypi
 [travis]: https://travis-ci.org/coleslaw481/nbgwas_rest
 [rstninja]: http://rst.ninjs.org/
+[anaconda]: https://anaconda.org/
 
 This page describes creation of a new release for nbgwas_rest
 
@@ -18,10 +19,14 @@ make coverage
 ```
 The above command runs the unit tests and calculates code coverage of the unit tests.  
 
+**NOTE:** If using [Anaconda][anaconda] on a Mac the above command may fail, in which case run `make coveragemac`
+
 ```Bash
  make test
 ````
 All tests should pass
+
+**NOTE:** If using [Anaconda][anaconda] on a Mac the above command may fail, in which case run `make testmac`
 
 ```Bash
 make lint
