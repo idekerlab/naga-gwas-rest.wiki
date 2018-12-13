@@ -1,6 +1,6 @@
 [testpypi]: https://testpypi.python.org/pypi
 [pypi]: https://pypi.python.org/pypi
-[travis]: https://travis-ci.org/coleslaw481/nbgwas_rest
+[travis]: https://travis-ci.org/idekerlab/nbgwas_rest
 [rstninja]: http://rst.ninjs.org/
 [anaconda]: https://anaconda.org/
 
@@ -97,7 +97,7 @@ dist
 
 **Be sure to add release notes to HISTORY.rst file in source tree and be sure the text is in restructured text format otherwise it will fail to install on [PyPI][pypi]. To check text [paste it into this site][rstninja]**
 
-1. From https://github.com/coleslaw481/nbgwas_rest click on **releases** link.
+1. From https://github.com/idekerlab/nbgwas_rest click on **releases** link.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
 1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
