@@ -16,7 +16,7 @@ THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. YOU HAVE BEEN WARNED
 Code can be downloaded by running the following command (if git not available repo can be downloaded and uncompressed)
 
 ```Bash
-  git clone https://github.com/coleslaw481/nbgwas_rest.git
+  git clone https://github.com/idekerlab/nbgwas_rest.git
   cd nbgwas_rest
 ```
 
@@ -47,7 +47,7 @@ export FLASK_APP=nbgwas_rest
   flask run --host=0.0.0.0
 ```
 
-Once launched open a browser on your computer to http://localhost:5000/nbgwas and if successful a page with REST documentation should be visible.
+Once launched open a browser on your computer to http://localhost:5000/ and if successful a page with REST documentation should be visible.
 
 ### 7) Start nbgwas_taskrunner.py
 
