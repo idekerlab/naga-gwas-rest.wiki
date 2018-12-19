@@ -50,7 +50,11 @@ nbgwas_taskrunner.py -vv --wait_time 1 --protein_coding_dir /var/www/nbgwas_rest
 # Type <Ctrl>-a d to exit screen and screen -r to resume
 ```
 
-Once `nbgwas_taskrunner.py` is running launched open a browser on your computer to http://localhost:8081/ and if successful the full application should be visible.
+Once `nbgwas_taskrunner.py` is running launched open a browser on your computer to 
+
+http://localhost:8081/ 
+
+and if successful the full application should be visible.
 
 ### 5) Shutdown and destroy the virtual machine
 
