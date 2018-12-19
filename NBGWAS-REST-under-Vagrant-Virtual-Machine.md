@@ -38,34 +38,21 @@ vagrant ssh
 
 The above command should have connected the terminal to the virtual machine.
 
-### 4) Start REST service
+### 4) Start nbgwas_taskrunner.py
 
-Now that we are on the virtual machine from the previous invocation of `vagrant ssh`, run the following command to start the REST service in development mode:
-
-```Bash
-export FLASK_APP=nbgwas_rest
-  flask run --host=0.0.0.0
-```
-
-Once launched open a browser on your computer to http://localhost:5000/ and if successful a page with REST documentation should be visible.
-
-### 7) Start nbgwas_taskrunner.py
-
-There are two parts to the nbgwas_rest service, the REST web interface and a task runner `nbgwas_taskrunner.py` In this step we will start the `nbgwas_taskrunner.py` on the virtual machine
-
-Open another terminal on your machine and change to the nbgwas_rest directory (same one as in step 1). Once there run these commands:
+Now that we are on the virtual machine from the previous invocation of `vagrant ssh`, run the following command to start the `nbgwas_taskrunner.py`:
 
 ```Bash
-vagrant ssh
-nbgwas_taskrunner.py -vvvv --wait_time 1 /tmp
+screen
+sudo -u apache /bin/bash
+export PATH=/opt/miniconda3/bin:$PATH
+nbgwas_taskrunner.py -vv --wait_time 1 --protein_coding_dir /var/www/nbgwas_rest/tasks/protein_coding_dir /var/www/nbgwas_rest/tasks
+# Type <Ctrl>-a d to exit screen and screen -r to resume
 ```
 
-The `nbgwas_taskrunner.py` will run indefinitely looking for tasks to process.
+Once `nbgwas_taskrunner.py` is running launched open a browser on your computer to http://localhost:8081/ and if successful the full application should be visible.
 
-Now leave this window aside and try running a job via the REST service. When done running jobs hit `Ctrl-c` and then type `exit` to get off of the virtual machine.
-
-
-### 6) Shutdown and destroy the virtual machine
+### 5) Shutdown and destroy the virtual machine
 
 Make sure you have exited vagrant and from the nbgwas_rest repo issue the following command:
 
