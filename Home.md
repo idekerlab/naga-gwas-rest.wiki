@@ -2,7 +2,7 @@
 
 nbgwas_rest is a REST service front-end for [Network Assisted Genomic Analysis][nbgwas] tool.
 
-More information about NBGWAS can be found [here][nbgwas]
+More information about NAGA can be found [here][nbgwas]
 
 
 #### Developer topics
