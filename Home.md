@@ -1,6 +1,6 @@
 [nbgwas]: https://github.com/shfong/nbgwas
 
-nbgwas_rest is a REST service front-end for [Network Boosted Genome Wide Association Studies(NBGWAS)][nbgwas] tool.
+nbgwas_rest is a REST service front-end for [Network Assisted Genomic Analysis][nbgwas] tool.
 
 More information about NBGWAS can be found [here][nbgwas]
 
