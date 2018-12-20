@@ -1,4 +1,6 @@
 [vagrant]: https://www.vagrantup.com/
+[virtualbox]: https://www.virtualbox.org/
+
 This page describes how to launch NAGA REST service under a Vagrant Virtual Machine.
 
 THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. YOU HAVE BEEN WARNED
@@ -6,7 +8,7 @@ THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. YOU HAVE BEEN WARNED
 ## Requirements
 
 * [Vagrant][vagrant]
-* Virtual Box
+* [Virtual Box][virtualbox]
 * At least 8gb of ram
 * Git (to download repo)
 * Linux/Mac computer (Would also work on windows, but requires other steps to enable ssh access)
