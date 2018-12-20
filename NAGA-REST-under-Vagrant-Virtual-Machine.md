@@ -1,5 +1,5 @@
 [vagrant]: https://www.vagrantup.com/
-This page describes how to launch NBGWAS REST service under a Vagrant Virtual Machine.
+This page describes how to launch NAGA REST service under a Vagrant Virtual Machine.
 
 THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. YOU HAVE BEEN WARNED
 
