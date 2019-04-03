@@ -48,7 +48,7 @@ Now that we are on the virtual machine from the previous invocation of `vagrant 
 screen
 sudo -u apache /bin/bash
 export PATH=/opt/miniconda3/bin:$PATH
-naga_taskrunner.py -vv --wait_time 1 --protein_coding_dir /var/www/nbgwas_rest/tasks/protein_coding_dir /var/www/nbgwas_rest/tasks
+naga_taskrunner.py -vv --nodaemon --wait_time 1 --protein_coding_dir /var/www/nbgwas_rest/tasks/protein_coding_dir /var/www/nbgwas_rest/tasks
 # Type <Ctrl>-a d to exit screen and screen -r to resume
 ```
 
