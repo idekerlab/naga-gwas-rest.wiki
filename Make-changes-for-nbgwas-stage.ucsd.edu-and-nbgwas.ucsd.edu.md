@@ -11,7 +11,7 @@
   2. For production. Make a PyPI release (See wiki notes for more instruction). 
       * become root
       * ps -elf | grep naga # this is to check process running naga. 
-      * kill the id
+      * kill <ID> # ID running naga
       * pip uninstall naga-gwas-rest
       * pip install naga-gwas-rest # assuming new version PyPI is deployed 
       service httpd restart # restart the service
