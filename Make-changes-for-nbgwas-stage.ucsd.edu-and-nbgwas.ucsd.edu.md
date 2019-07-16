@@ -14,4 +14,4 @@
       * kill <ID> # ID running naga
       * pip uninstall naga-gwas-rest
       * pip install naga-gwas-rest # assuming new version PyPI is deployed 
-      service httpd restart # restart the service
+      * service httpd restart # restart the service
